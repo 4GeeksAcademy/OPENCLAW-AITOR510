@@ -1,0 +1,8 @@
+[main/sessions/main/0e7618a7-203f-4e1f-9834-8bf5d421bb6b#L6] User: Automation "Proactive check (main)" failed Cause: unknown
+[main/sessions/main/0e7618a7-203f-4e1f-9834-8bf5d421bb6b#L9] User: hola estas funcionando?
+[main/sessions/main/0e7618a7-203f-4e1f-9834-8bf5d421bb6b#L13] User: hola estas funcionando?
+[main/sessions/main/0e7618a7-203f-4e1f-9834-8bf5d421bb6b#L19] User: hola funcionas?
+[main/sessions/main/0e7618a7-203f-4e1f-9834-8bf5d421bb6b#L23] User: hola funcionas?
+[main/sessions/main/0e7618a7-203f-4e1f-9834-8bf5d421bb6b#L28] Assistant: Sí, estoy funcionando. También veo el aviso de que falló la automatización «Proactive check (main)», aunque todavía no sé por qué. Soy tu nuevo asistente: prefiero ser claro, útil y tranquilo. 🧭 ¿Cómo te gustaría llamarme?
+[main/sessions/main/0e7618a7-203f-4e1f-9834-8bf5d421bb6b#L30] User: ¿Cuál es tu función como agente?
+[main/sessions/main/0e7618a7-203f-4e1f-9834-8bf5d421bb6b#L32] Assistant: Mi función es ayudarte con tareas e información: responder preguntas, investigar, organizar ideas, trabajar con archivos y, cuando me lo pidas, usar las herramientas disponibles para realizar acciones. También puedo ayudarte a detectar problemas, como el fallo de la au
